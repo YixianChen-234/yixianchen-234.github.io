@@ -73,7 +73,16 @@ nav_order: 1
   }
 
   .rh-sec { margin-top: 2.6rem; border-bottom: 1px solid var(--global-divider-color); padding-bottom: 0.3rem; }
+
+  /* Overview figure at the top of the page: sits just under the page title. */
+  .rh-overview { margin: 1.2rem 0 1rem; }
 </style>
+
+<div class="rh-block rh-overview">
+  <div class="rh-fig">
+    <figure><img src="{{ '/assets/img/research/research-arc.webp' | relative_url }}" width="2400" height="1130" loading="eager" decoding="async" data-zoom-src="{{ '/assets/img/research/research-arc-zoom.webp' | relative_url }}" alt="Overview of my research: gully erosion studies (mapping accuracy, regional gully form, development rates, processes' erosion contribution, global gully maps) and flood prediction studies (improved river slope, dynamic river slope, FIM rating-curve calibration), linked by two branch projects, RiverJoin and gully effects on downslope erosion"><figcaption>My research at a glance. Top row: gully erosion, from my PhD and postdoc in China and Belgium. Bottom row: flood prediction at the University of Alabama with NOAA CIROH. Each row runs left to right, one question leading to the next; the middle row shows two branch projects.</figcaption></figure>
+  </div>
+</div>
 
 <h2 class="rh-sec">Flood</h2>
 
