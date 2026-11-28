@@ -11,7 +11,7 @@ nav_order: 3
   /* First-authored entries (lead = true in papers.bib) are listed first, then the rest;
      each list is sorted by year and month. The counter is reset on the container so
      numbering runs on across both lists. */
-  #pub-confs { counter-reset: pubnum 19; }
+  #pub-confs { counter-reset: pubnum 20; }
   .publications ol.bibliography {
     list-style: none;
     padding-left: 0;
