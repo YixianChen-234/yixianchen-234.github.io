@@ -88,7 +88,7 @@ nav_order: 1
 
 <div class="rh-block">
   <div class="rh-text">
-    <h3>Improved river slope for the U.S. operational flood model</h3>
+    <h3>Improved River Slope for the U.S. Operational Flood Model</h3>
     <div class="rh-cite"><span class="rh-me">Chen Y</span>, Cohen S, Baruah A, Devi D, Dhital S, Tian D, Munasinghe D (2025). <em>Scientific Data</em> 12, 1657. <a href="https://doi.org/10.1038/s41597-025-05941-6">DOI</a> · <a href="https://doi.org/10.5281/zenodo.21632749">data</a></div>
     <div class="rh-body">River slope drives the synthetic rating curves inside NOAA's operational Height Above Nearest Drainage flood inundation mapping (HAND-FIM) system, but those slopes came from a hydroconditioned national DEM that cannot resolve the near-flat gradients of real rivers. I replaced them with slopes from NASA's ICESat-2 laser altimetry (IRIS), supplemented by SWORD.<br><br>The improved slopes raised flood-map accuracy by an average of <strong>31%</strong> (Critical Success Index) across eight U.S. flood events, and were merged into <a href="https://github.com/NOAA-OWP/inundation-mapping"><code>NOAA-OWP/inundation-mapping</code></a> in May 2025, where the operational system uses them.</div>
   </div>
@@ -100,7 +100,7 @@ nav_order: 1
 
 <div class="rh-block">
   <div class="rh-text">
-    <h3>riverjoin &mdash; making satellite data reach operational models</h3>
+    <h3>riverjoin &mdash; Making Satellite Data Reach Operational Models</h3>
     <div class="rh-cite">Open-source Python package. <a href="https://github.com/sdmlua/riverjoin_py">GitHub</a> · <a href="https://pypi.org/project/riverjoin/">PyPI</a></div>
     <div class="rh-body">Hydrographic datasets disagree on flowline density, length, spatial offset and network topology, and that is precisely why better satellite measurements could not be attached to the operational river network. <code>riverjoin</code> reconciles them: it joins <strong>any</strong> two linear river networks given only geometry and basic connectivity fields, and transfers attributes in both directions.<br><br>Demonstrated across six dataset pairs &mdash; HAND-FIM &harr; SWORD, IRIS and GEOGLOWS; SWORD &harr; GEOGLOWS, MERIT Basins and GRIT &mdash; from catchment to global scale. It also powers GEOGLOWS-driven flood mapping in FIMserv, extending operational-grade flood inundation mapping beyond the United States.</div>
   </div>
@@ -112,7 +112,7 @@ nav_order: 1
 
 <div class="rh-block">
   <div class="rh-text">
-    <h3>Temporal variability of global river slope from SWOT</h3>
+    <h3>Temporal Variability of Global River Slope from SWOT</h3>
     <div class="rh-cite"><span class="rh-me">Chen Y</span>, Cohen S, Dhital S, Devi D, Baruah A (2026). <em>Geophysical Research Letters</em>, under revision. <a href="https://doi.org/10.5281/zenodo.17926443">data</a></div>
     <div class="rh-body">Operational models treat river slope as a fixed property, but water-surface slope varies with discharge, season and channel change. Using <strong>Hydrocron</strong>, NASA's SWOT time-series service, I collected every available observation worldwide between August 2023 and May 2025, queried against SWORD v16 reach identifiers.<br><br>For each reach I extracted water-surface slope, elevation, width and detected area <strong>together with their uncertainty estimates and quality flags</strong> &mdash; producing a global, monthly, reach-level slope dataset that carries its own error budget, and the basis for supplying time-corresponding rather than static slope to flood models.</div>
   </div>
@@ -123,7 +123,7 @@ nav_order: 1
 
 <div class="rh-block">
   <div class="rh-text">
-    <h3>Optimal synthetic rating curve calibration</h3>
+    <h3>Optimal Synthetic Rating Curve Calibration</h3>
     <div class="rh-cite">NOAA CIROH FY26 · PI · $300K total · 2026&ndash;2027</div>
     <div class="rh-body">NOAA's operational HAND-FIM system turns National Water Model flow forecasts into flood maps through a <strong>synthetic rating curve</strong> for every river reach &mdash; a computed link between flow and water level, built from the channel's shape, slope and roughness and calibrated against observed floods. Better versions of those inputs now exist, but improving one in isolation can make the calibrated model worse, because the calibration was balanced around the old values &mdash; something I found while validating the river slope work. This project tests <strong>twelve calibration scenarios</strong>, from the current operational default to combinations of improved riverbed shape (bathymetry), slope and land-cover-based roughness, and trains models that recommend the best calibration for each reach, evaluated over roughly <strong>1,000 reach-scale benchmark samples</strong>.<br><br>First results for the January 2016 flood in Conway, Arkansas, scored against a FIMbench benchmark flood map, show why a local choice matters. The operational calibration reached a critical success index (CSI) of 0.38, and the best single scenario &mdash; all three improvements combined &mdash; reached 0.62, but <strong>no single scenario wins everywhere</strong>. Choosing the best-scoring of ten scenarios for each catchment raised CSI to <strong>0.71</strong>; choosing the one with the fewest wrongly mapped cells raised it to <strong>0.74</strong> and removed 59% of the wrongly mapped area (62.5 of 106.1 km&sup2;).</div>
   </div>
@@ -136,7 +136,7 @@ nav_order: 1
 
 <div class="rh-block">
   <div class="rh-text">
-    <h3>Can gullies be trusted from satellite imagery?</h3>
+    <h3>Can Gullies Be Trusted from Satellite Imagery?</h3>
     <div class="rh-cite"><span class="rh-me">Chen Y</span>, Jiao J, Wei Y, Zhao H, Yu W, Cao B (2019). <em>International Journal of Environmental Research and Public Health</em> 16(3), 369.</div>
     <div class="rh-body">Most gully studies interpret morphology from high-resolution imagery without first testing whether the imagery represents gullies accurately. Before mapping gullies at regional scale, I measured how well it works.<br><br>Using Pleiades-1B imagery at 0.5 m panchromatic resolution, gully planform can be interpreted accurately overall: larger gullies are captured more accurately, more complex planforms less so, and winter imagery is largely unaffected by vegetation. From field-measured gully area and perimeter I built correction models &mdash; R&sup2; = 0.99 for area and R&sup2; = 0.98 for perimeter (n = 130) &mdash; which made the regional work that followed defensible.</div>
   </div>
@@ -148,7 +148,7 @@ nav_order: 1
 
 <div class="rh-block">
   <div class="rh-text">
-    <h3>Gully morphology and density along a rainfall gradient</h3>
+    <h3>Gully Morphology and Density along a Rainfall Gradient</h3>
     <div class="rh-cite"><span class="rh-me">Chen Y</span>, Jiao J, Yan X, Li J, Vanmaercke M, Wang N (2024). <em>Catena</em> 236, 107773.</div>
     <div class="rh-body">Gully research on the Chinese Loess Plateau had concentrated on individual gullies and small watersheds. This study asked how gully morphology and density vary across the whole region, and what controls that variation.<br><br>Gully dimensions increase from north to south &mdash; width most of all &mdash; under the joint influence of rainfall and the slope of the contributing drainage area. Number, length and area densities all decrease as vegetation cover rises, and number density matters more than gully size in setting overall density. Rainy-season rainfall and vegetation cover emerge as the dominant regional controls, with rainfall's indirect effect through vegetation outweighing its direct effect on gully occurrence.</div>
   </div>
@@ -170,7 +170,7 @@ nav_order: 1
 
 <div class="rh-block">
   <div class="rh-text">
-    <h3>Gully development in response to upslope land cover, 1976&ndash;2019</h3>
+    <h3>Gully Development in Response to Upslope Land Cover, 1976&ndash;2019</h3>
     <div class="rh-cite"><span class="rh-me">Chen Y</span> (2021). <em>Morphological Spatial Variation and Development Mechanisms of Gullies on the Chinese Loess Plateau</em>. PhD dissertation, University of Chinese Academy of Sciences, Chapter 4. In Chinese with English abstract. The 1976&ndash;1997 results are published in <a href="https://doi.org/10.11975/j.issn.1002-6819.2017.17.016">Chen et al. (2017)</a>.</div>
     <div class="rh-body">Whether the Grain-for-Green programme slowed gully erosion can only be judged against what gullies did before it. In the Fangta catchment (Ansai, Loess Plateau) I reconstructed the valley edges of seven large gullies from 1:10,000 topographic maps for 1976 and 1997 and from Google Earth imagery for 2008 and 2017, monitored small-gully heads in the field with RTK GNSS and erosion pins over 2016&ndash;2019, and related each period's gully development to land use and vegetation cover in the upslope drainage area.<br><br>As cropland gave way to terraces, forest and grassland, gully erosion fell sharply. The density of actively retreating small-gully heads on the large gullies dropped from 4,099 &plusmn; 2,031 to 1,140 &plusmn; 187 per km&sup2;, the annual growth of valley area from 3.21 &plusmn; 2.76% to 1.48 &plusmn; 0.90%, and head retreat from 0.49 to 0.30 to 0.011 m yr<sup>&minus;1</sup> across 1976&ndash;1997, 2008&ndash;2017 and 2016&ndash;2019. Valley widening, headward erosion and new small gullies all drove growth before the programme; by 2008&ndash;2017 only a much-reduced widening remained. <strong>Terraces curb widening and new gullies by cutting runoff, while head retreat responds most to vegetation</strong>, especially grass, which becomes increasingly effective once vegetation cover exceeds about 40&ndash;45%.</div>
   </div>
@@ -182,7 +182,7 @@ nav_order: 1
 
 <div class="rh-block">
   <div class="rh-text">
-    <h3>Catchment-scale erosion contributions of different processes</h3>
+    <h3>Catchment-Scale Erosion Contributions of Different Processes</h3>
     <div class="rh-cite"><span class="rh-me">Chen Y</span>, Vanmaercke M, Jiao J, Bai L, Tang B, Wang N, Zhang Y, Wang H (2023). <em>Land Degradation &amp; Development</em> 34(2), 403&ndash;422. <a href="https://doi.org/10.1002/ldr.4468">DOI</a></div>
     <div class="rh-body">After a rainstorm with an estimated 200-year return period struck Zizhou County in July 2017, I went to study gully erosion &mdash; and measured every other process as well. That decision produced the result.<br><br>Landsliding contributed 4,433 &plusmn; 657 t km<sup>&minus;2</sup> (37 &plusmn; 4%) and the <strong>collapse of terraces and check dams 3,927 &plusmn; 1,009 t km<sup>&minus;2</sup> (33 &plusmn; 4%)</strong>, ahead of rill erosion (24 &plusmn; 3%) and gully erosion (7 &plusmn; 4%). The engineered erosion controls, once they failed, were the second-largest sediment source in the catchment &mdash; many failures traceable to maintenance gaps and design choices rather than to the storm alone. The low gully contribution is the mirror-image finding: evidence that vegetation restoration has worked.</div>
   </div>
@@ -195,7 +195,7 @@ nav_order: 1
 
 <div class="rh-block">
   <div class="rh-text">
-    <h3>The first global map of gully occurrence</h3>
+    <h3>The First Global Map of Gully Occurrence</h3>
     <div class="rh-cite"><span class="rh-me">Chen Y</span>, De Geeter S, Poesen J, Matthews F, Campforts B, Borrelli P, Panagos P, Vanmaercke M (2026). <em>International Soil and Water Conservation Research</em> 14, 100572. <a href="https://doi.org/10.1016/j.iswcr.2025.09.004">DOI</a> · <a href="https://esdac.jrc.ec.europa.eu/content/global-patterns-gully-occurrence">ESDAC</a></div>
     <div class="rh-body">Gully erosion drives land degradation worldwide, but no global picture existed of where gullies occur or what controls them. The bottleneck was labelled data, not algorithms.<br><br>I designed a rapid scoring scheme &mdash; each 1 km&sup2; site scored from high-resolution satellite imagery in one to two minutes &mdash; and generated a global training set of <strong>17,499 sites</strong>, with repeat interpretation agreeing at r&sup2; = 0.95. A <strong>100-model random forest ensemble</strong> over 26 environmental predictors then mapped gully head density and susceptibility at 1 km&sup2; resolution, published with an explicit uncertainty layer.<br><br>Anthropogenically sensitive hotspots include the Chinese Loess Plateau, the Ethiopian Highlands, and much of the Mediterranean and Sahel. Deserts also show high gully densities, but there the cause is natural &mdash; a distinction with direct consequences for land management.</div>
   </div>
