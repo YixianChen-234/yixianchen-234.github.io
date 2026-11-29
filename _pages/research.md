@@ -84,7 +84,7 @@ nav_order: 1
   </div>
 </div>
 
-<h2 class="rh-sec">Flood</h2>
+<h2 class="rh-sec">Flood Prediction</h2>
 
 <div class="rh-block">
   <div class="rh-text">
