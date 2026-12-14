@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Presented two posters at the **2026 AGU Annual Meeting** in San Francisco, CA: _Sensitivity-Informed Synthetic Rating Curve Calibration for NOAA Flood Mapping_ and _RiverJoin: Joining River Flowlines for Bidirectional Data Transfer across Hydrographic Datasets_.
+Presented two posters at the **2026 American Geophysical Union (AGU) Annual Meeting** in San Francisco, CA: _Sensitivity-Informed Synthetic Rating Curve Calibration for NOAA Flood Mapping_ and _RiverJoin: Joining River Flowlines for Bidirectional Data Transfer across Hydrographic Datasets_.
